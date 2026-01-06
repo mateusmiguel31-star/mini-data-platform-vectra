@@ -1,0 +1,14 @@
+# Ambiente virtual
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Dados (raw e trusted)
+data/raw/
+data/trusted/
+
+# Sistema
+Thumbs.db
+.DS_Store
